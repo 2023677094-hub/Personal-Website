@@ -1,0 +1,187 @@
+/* ------------------- General Reset ------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-image: url('bg1.jpg');
+    background-repeat: no-repeat;  
+    background-size: cover;        
+    color: #f0f0f0;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ------------------- Heading ------------------- */
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 2.5rem;
+    color: #1e00ff;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+/* ------------------- Navigation ------------------- */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: rgba(0,0,0,0.6);
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background: #FFD700;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* Content Area */
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Headings inside content */
+.content h2, .content h3 {
+    color: #FFD700;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px #000;
+    text-align: center;
+}
+
+/* ===============================
+   EXPERIENCE / SECTION BOX
+================================ */
+.exp-section {
+    margin-top: 35px;
+    background: rgba(30, 30, 30, 0.9);
+    padding: 25px 30px;
+    border-left: 5px solid #FFD700;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 0 18px rgba(255,215,0,0.25);
+    transition: 0.3s;
+}
+
+.exp-section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 28px rgba(255,215,0,0.45);
+}
+
+.exp-section h3 {
+    color: #FFD700;
+    margin-bottom: 12px;
+    text-shadow: 0 0 6px rgba(255,215,0,0.5);
+}
+
+/* ===============================
+   LIST STYLE
+================================ */
+.exp-section ul {
+    list-style: none;
+    padding-left: 15px;
+}
+
+.exp-section ul li {
+    padding-left: 18px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.exp-section ul li::before {
+    content: "•";
+    color: #FFD700;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* ===============================
+   IMAGE + TEXT FLEX
+================================ */
+.work-flex,
+.project-box {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.work-img,
+.project-image img {
+    width: 180px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #FFD700;
+    box-shadow: 0 0 15px rgba(255,215,0,0.45);
+}
+
+/* ===============================
+   GALLERY
+================================ */
+.experience-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.experience-gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #FFD700;
+    transition: 0.3s;
+}
+
+.experience-gallery img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 22px rgba(255,215,0,0.6);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.8); 
+    color: #fff;                  
+    font-size: 0.9rem;
+    position: relative;
+    bottom: 0;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.5); 
+}
+
+/* ===============================
+   ANIMATION
+================================ */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
